@@ -1,0 +1,6 @@
+{
+  "name": "جزيرة النسيم | Breeze Island 3D",
+  "description": "لعبة مغامرات ثلاثية الأبعاد خفيفة بأسلوب الأنمي مع اختيار شخصية فتاة أو فتى واستكشاف عالم صغير بالتحرك والقفز ودعم كامل للهواتف.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
